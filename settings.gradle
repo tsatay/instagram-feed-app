@@ -1,0 +1,5 @@
+rootProject.name = 'instegram-feed-app'
+include 'user-service'
+include 'post-service'
+include 'feed-service'
+

@@ -1,0 +1,13 @@
+
+server:
+  port: 8083
+
+spring:
+  application:
+    name: feed-service
+  redis:
+    host: local
+    port: 6079
+  rabbitmq:
+    host: local
+    port: 5672
