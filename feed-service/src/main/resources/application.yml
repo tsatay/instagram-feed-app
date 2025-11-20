@@ -10,4 +10,6 @@ spring:
     port: 6079
   rabbitmq:
     host: local
-    port: 5672
+    port: 5674
+    user: guest
+    password: guest

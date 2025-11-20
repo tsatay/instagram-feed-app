@@ -1,4 +1,4 @@
-package com.social.postservice.instegram_feed_app;
+package com.social.instegram_feed_app;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
